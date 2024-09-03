@@ -1,10 +1,13 @@
+[>  # **Project Documentation: Personalised Travel Itinerary Generator**](https://srinivas-travel-itinerary-generator.vercel.app/)
 ---
-
->  # **Project Documentation: Personalised Travel Itinerary Generator**
 
 ## **Introduction**
 
 The **Personalised Travel Itinerary Generator** is a React-based web application designed to generate custom travel itineraries based on user inputs. The application uses several technologies to provide a seamless user experience, including Google OAuth for authentication, Google Gemini API for generating travel plans, and Firebase for data storage. The project is deployed on Vercel and can be accessed [here](https://srinivas-travel-itinerary-generator.vercel.app/).
+
+---
+![1](https://github.com/user-attachments/assets/acc5fbdf-beb5-48a3-b127-f7302d3451ed)
+---
 
 ## **Architecture Overview**
 
@@ -21,7 +24,24 @@ The application is built using the following key components:
 
 3. **Authentication**: Google OAuth is used for user authentication, ensuring secure access to personalized features.
 
+---
+![4](https://github.com/user-attachments/assets/745495cf-4234-4ad6-aa4d-2c60479370fc)
+---
+
+---
+![5](https://github.com/user-attachments/assets/4da11034-f2ca-4dfe-9dc1-7d728f209062)
+---
+
 4. **Deployment**: The project is deployed on Vercel, ensuring scalability and performance.
+
+5.Technologies Used
+* React: For building the user interface with a component-based approach.
+* Tailwind CSS: For styling, ensuring a responsive and modern design.
+* Google Generative AI: For generating personalized travel itineraries.
+* Google Places API: For retrieving details about locations.
+* Firebase Firestore: For storing and managing user data and trip information.
+* Google OAuth: For user authentication and authorization.
+* Vercel: For deploying the application.
 
 ## **Key Decisions**
 
@@ -30,25 +50,42 @@ The application is built using the following key components:
 - **Firebase**: Used for its robust authentication and real-time database features, facilitating secure data management and user authentication.
 - **Vercel**: Deployed on Vercel for its ease of use and seamless integration with GitHub for continuous deployment.
 
-## **Implementation Details**
+## **Implementation Details** 
 
-### **User Interaction**
+**User Interaction**
+* Users interact with the application through a series of steps:
+- * Sign-In: Users sign in using Google OAuth, which authenticates them and manages their session.
+- * Create Trip: After signing in, users can access the "Create Trip" page to input their travel preferences.
+- * Generate Itinerary: Users submit their preferences, and the application uses Google Generative AI to generate a personalized travel plan.
+- * View Results: The generated itinerary, including hotel options and place recommendations, is displayed on the results page.
 
-1. **Landing Page**: Users are greeted with a Hero component that introduces the application and prompts them to get started.
-2. **Authentication**: Users can sign in using their Google account via the Header component. This allows the application to access user information and provide a personalized experience.
-3. **Itinerary Generation**: After signing in, users can generate travel itineraries by providing their travel preferences. The application communicates with the Google Gemini API to fetch and display relevant travel plans.
+**Code Functionality**
 
-### **Code Functionality**
+- * Header Component: Manages user authentication, displays profile information, and provides navigation options. Handles sign-in and sign-out operations.
+- * Hero Component: Provides an introductory section with a call-to-action button for starting the trip planning process.
+- * Itinerary Generation: The backend APIs are called to retrieve and process data based on user inputs, which is then used to generate and display the itinerary.
 
-- **Header Component**: Manages user login and logout using Google OAuth. It displays the user's profile picture and provides options for signing in and out.
-- **Hero Component**: Displays a welcoming message and a button to start generating itineraries.
-- **Google Gemini API Integration**: Sends requests to the API to generate travel itineraries based on user preferences.
-- **Firebase Integration**: Stores user data and handles authentication.
+**Inputs Required**
 
-### **Inputs**
+- * Location: The destination for the travel itinerary.
+- * Trip Duration: The number of days for which the itinerary is to be generated.
+- * Budget: The budget constraints for hotel options.
+- * Travel Preferences: User preferences for places to visit and activities.
 
-- **Travel Preferences**: Users provide information such as location, budget, and travel duration to generate a personalized itinerary.
-- **User Authentication**: Google account credentials are used to authenticate users.
+---
+![3](https://github.com/user-attachments/assets/e79937dc-11be-4a2f-bf8c-b435a864c5d7)
+---
+
+---
+![2](https://github.com/user-attachments/assets/d6a8c466-7255-4bc1-934f-6ed976bf4dd6)
+---
+
+---
+![7](https://github.com/user-attachments/assets/ece59e3f-8a9c-437f-8b17-c3a9c78f6ef9)
+---
+---
+**My trip**
+![6](https://github.com/user-attachments/assets/db06d0b7-9a25-4ffa-9d1c-11948dcf05d6)
 
 ## **Challenges and Resolutions**
 
