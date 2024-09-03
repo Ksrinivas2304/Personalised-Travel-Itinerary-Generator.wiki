@@ -6,7 +6,8 @@
 The **Personalised Travel Itinerary Generator** is a React-based web application designed to generate custom travel itineraries based on user inputs. The application uses several technologies to provide a seamless user experience, including Google OAuth for authentication, Google Gemini API for generating travel plans, and Firebase for data storage. The project is deployed on Vercel and can be accessed [here](https://srinivas-travel-itinerary-generator.vercel.app/).
 
 ---
-![1](https://github.com/user-attachments/assets/acc5fbdf-beb5-48a3-b127-f7302d3451ed)
+![1](https://github.com/user-attachments/assets/37570b87-ec89-4b5f-b4fd-d775b9fa480e)
+
 ---
 
 ## **Architecture Overview**
