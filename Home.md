@@ -1,6 +1,6 @@
 ---
 
-> > > # **Project Documentation: Personalised Travel Itinerary Generator**
+>  # **Project Documentation: Personalised Travel Itinerary Generator**
 
 ## **Introduction**
 
@@ -70,5 +70,6 @@ The application is built using the following key components:
 The project is successfully deployed on Vercel, offering users a scalable and responsive web application for generating personalized travel itineraries.
 
 ---
+![Screenshot 2024-08-27 202015](https://github.com/user-attachments/assets/a3a4fb1d-a322-41e8-9ac5-6d7874a9850b)
 
-Feel free to modify or expand any sections as needed!
+
