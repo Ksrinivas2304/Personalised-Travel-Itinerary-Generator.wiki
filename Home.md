@@ -1,4 +1,4 @@
-[>  # **Project Documentation: Personalised Travel Itinerary Generator**](https://srinivas-travel-itinerary-generator.vercel.app/)
+[Personalised Travel Itinerary Generator**](https://srinivas-travel-itinerary-generator.vercel.app/)
 ---
 
 ## **Introduction**
