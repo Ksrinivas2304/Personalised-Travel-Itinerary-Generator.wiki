@@ -1,4 +1,4 @@
-[Personalised Travel Itinerary Generator**](https://srinivas-travel-itinerary-generator.vercel.app/)
+[Personalised Travel Itinerary Generator](https://srinivas-travel-itinerary-generator.vercel.app/)
 ---
 
 ## **Introduction**
@@ -99,13 +99,14 @@ The application is built using the following key components:
 - **Additional Features**: Include features such as saving and sharing itineraries, and adding more customization options for travel plans.
 - **Performance Optimization**: Optimize application performance by reducing load times and improving responsiveness.
 
+The project is successfully deployed on Vercel, offering users a scalable and responsive web application for generating personalized travel itineraries.
+
 ## **GitHub and Project Links**
 
 - **GitHub Repository**: [Personalised Travel Itinerary Generator](https://github.com/Ksrinivas2304/Personalised-Travel-Itinerary-Generator)
 - **Project URL**: [Travel Itinerary Generator](https://srinivas-travel-itinerary-generator.vercel.app/)
-- **Portfolio**: [Linktree](https://linktr.ee/Ksrinivas2304)
+- **Portfolio**: [Kusumanchi Srinivas](https://linktr.ee/Ksrinivas2304)
 
-The project is successfully deployed on Vercel, offering users a scalable and responsive web application for generating personalized travel itineraries.
 
 ---
 ![Screenshot 2024-08-27 202015](https://github.com/user-attachments/assets/a3a4fb1d-a322-41e8-9ac5-6d7874a9850b)
